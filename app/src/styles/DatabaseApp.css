@@ -1,0 +1,263 @@
+.db-app {
+  min-height: 100vh;
+}
+
+.db-main {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem 1.5rem 4rem;
+  display: flex;
+  flex-direction: column;
+  gap: 2.5rem;
+}
+
+.db-hero {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 2rem;
+  align-items: center;
+}
+
+.db-hero-text h2 {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: clamp(2rem, 3.4vw, 3.2rem);
+  margin: 0 0 0.75rem;
+  color: #0f172a;
+}
+
+.eyebrow {
+  text-transform: uppercase;
+  font-size: 0.75rem;
+  letter-spacing: 0.2em;
+  color: #0f766e;
+  font-weight: 600;
+  margin: 0 0 0.5rem;
+}
+
+.hero-subtitle {
+  font-size: 1.05rem;
+  color: #475569;
+  margin: 0;
+  max-width: 520px;
+}
+
+.db-hero-card {
+  background: var(--panel);
+  border: 1px solid var(--panel-border);
+  border-radius: 1.5rem;
+  padding: 1.5rem 1.75rem;
+  box-shadow: var(--shadow);
+  display: grid;
+  gap: 0.75rem;
+}
+
+.status-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+}
+
+.status-label {
+  font-size: 0.9rem;
+  color: var(--ink-soft);
+}
+
+.status-pill {
+  padding: 0.2rem 0.75rem;
+  border-radius: 999px;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.status-on {
+  background: rgba(16, 185, 129, 0.2);
+  color: #065f46;
+}
+
+.status-off {
+  background: rgba(248, 113, 113, 0.18);
+  color: #991b1b;
+}
+
+.status-neutral {
+  background: rgba(15, 118, 110, 0.15);
+  color: #0f766e;
+}
+
+.db-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;
+}
+
+.panel {
+  background: var(--panel);
+  border-radius: 1.5rem;
+  padding: 1.6rem;
+  border: 1px solid var(--panel-border);
+  box-shadow: var(--shadow);
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+  animation: riseIn 0.6s ease both;
+}
+
+.panel:nth-child(2) {
+  animation-delay: 0.1s;
+}
+
+.panel:nth-child(3) {
+  animation-delay: 0.2s;
+}
+
+.panel-header h3 {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 1.25rem;
+  margin: 0 0 0.35rem;
+}
+
+.panel-header p {
+  margin: 0;
+  color: var(--ink-soft);
+}
+
+.panel-body {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+.info-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.info-label {
+  font-size: 0.85rem;
+  color: var(--ink-soft);
+}
+
+.info-value {
+  font-weight: 600;
+  color: #0f172a;
+}
+
+.field-label {
+  font-size: 0.9rem;
+  color: var(--ink-soft);
+}
+
+.text-input,
+.text-area {
+  border-radius: 0.9rem;
+  border: 1px solid rgba(15, 23, 42, 0.12);
+  padding: 0.75rem 0.9rem;
+  background: rgba(255, 255, 255, 0.9);
+  font-size: 0.95rem;
+  color: var(--ink);
+  transition: border 0.2s ease, box-shadow 0.2s ease;
+}
+
+.text-input:focus,
+.text-area:focus {
+  outline: none;
+  border-color: rgba(249, 115, 22, 0.6);
+  box-shadow: 0 0 0 3px rgba(249, 115, 22, 0.2);
+}
+
+.text-area {
+  resize: vertical;
+}
+
+.button-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.primary-button,
+.secondary-button {
+  border-radius: 999px;
+  padding: 0.6rem 1.4rem;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.primary-button {
+  background: var(--accent);
+  color: white;
+  box-shadow: 0 12px 25px rgba(249, 115, 22, 0.3);
+}
+
+.secondary-button {
+  background: rgba(15, 118, 110, 0.15);
+  color: #0f766e;
+}
+
+.primary-button:disabled,
+.secondary-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  box-shadow: none;
+}
+
+.primary-button:not(:disabled):hover,
+.secondary-button:not(:disabled):hover {
+  transform: translateY(-2px);
+}
+
+.panel-message {
+  font-size: 0.9rem;
+  color: #92400e;
+  background: rgba(251, 191, 36, 0.15);
+  border-radius: 0.75rem;
+  padding: 0.6rem 0.8rem;
+}
+
+.record-preview {
+  background: rgba(15, 23, 42, 0.04);
+  border-radius: 1rem;
+  padding: 0.9rem;
+  display: grid;
+  gap: 0.6rem;
+}
+
+.mono {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 0.85rem;
+  color: #1f2937;
+  margin: 0;
+}
+
+.decrypted-box {
+  background: rgba(16, 185, 129, 0.12);
+  border-radius: 1rem;
+  padding: 0.9rem;
+  color: #065f46;
+}
+
+@keyframes riseIn {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 720px) {
+  .db-main {
+    padding: 1.5rem 1.2rem 3rem;
+  }
+
+  .db-hero-card {
+    padding: 1.2rem 1.3rem;
+  }
+}
